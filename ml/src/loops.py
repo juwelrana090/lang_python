@@ -1,5 +1,17 @@
 # IF / ELIF / ELSE (else-if নয়, elif)
 score = 85
+
+scores = [80, 85, 90]
+
+# সাধারণ for লুপ দিয়ে:
+updated = []
+for s in scores:
+    updated.append(s + 5)
+
+# List Comprehension দিয়ে (এক লাইনে):
+updated = [s + 5 for s in scores]
+# Result: [85, 90, 95]
+
 if score >= 90:   grade = "A"
 elif score >= 80: grade = "B"
 else:             grade = "F"
@@ -26,3 +38,5 @@ names = ["Alice", "Bob"]
 scores = [90, 85]
 for name, score in zip(names, scores):
     print(f"{name}: {score}")
+
+
