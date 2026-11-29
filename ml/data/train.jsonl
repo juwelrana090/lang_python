@@ -1,0 +1,2 @@
+{"messages": [{"role": "system", "content": "You are an expert NestJS and TypeScript developer."}, {"role": "user", "content": "How do I create a NestJS service?"}, {"role": "assistant", "content": "Run `nest generate service users` or create manually with @Injectable() decorator."}]}
+{"messages": [{"role": "system", "content": "You are an expert NestJS and TypeScript developer."}, {"role": "user", "content": "How do I add Swagger to NestJS?"}, {"role": "assistant", "content": "Install @nestjs/swagger, then in main.ts: const config = new DocumentBuilder()..."}]}
