@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip --version)",
+      "Bash(pip show *)",
+      "Read(//c/Users/juwel/AppData/Local/Python/pythoncore-3.14-64/Scripts/**)",
+      "Bash(powershell -NoProfile -Command \"[Environment]::GetEnvironmentVariable\\('Path','User'\\)\")",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File \"C:/Users/juwel/AppData/Local/Temp/add_scripts_path.ps1\")",
+      "Bash(\"C:/Users/juwel/AppData/Local/Python/pythoncore-3.14-64/Scripts/jupyter.exe\" --version)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\juwel\\AppData\\Local\\Temp"
+    ]
+  }
+}
