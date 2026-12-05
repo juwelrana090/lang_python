@@ -6,7 +6,14 @@
       "Read(//c/Users/juwel/AppData/Local/Python/pythoncore-3.14-64/Scripts/**)",
       "Bash(powershell -NoProfile -Command \"[Environment]::GetEnvironmentVariable\\('Path','User'\\)\")",
       "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File \"C:/Users/juwel/AppData/Local/Temp/add_scripts_path.ps1\")",
-      "Bash(\"C:/Users/juwel/AppData/Local/Python/pythoncore-3.14-64/Scripts/jupyter.exe\" --version)"
+      "Bash(\"C:/Users/juwel/AppData/Local/Python/pythoncore-3.14-64/Scripts/jupyter.exe\" --version)",
+      "Bash(where python *)",
+      "Bash(py --version)",
+      "Bash(py -0p)",
+      "Bash(powershell -NoProfile -Command '[Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\)')",
+      "Bash(echo \"exit: $?\")",
+      "Bash(powershell -NoProfile -Command '$u = [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\) -split \";\"; \"USER PATH pos1: \" + $u[0]; \"USER PATH pos2: \" + $u[1]; $m = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) -split \";\"; \\($m | Select-String -SimpleMatch \"WindowsApps\"\\) ?? \"Machine PATH: no WindowsApps entry\"')",
+      "Bash(powershell -NoProfile -Command '$u = [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\) -split \";\"; \"USER PATH pos1: \" + $u[0]; \"USER PATH pos2: \" + $u[1]; $m = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) -split \";\"; $w = $m | Select-String -SimpleMatch \"WindowsApps\"; if \\($w\\) { \"Machine PATH still has: $w\" } else { \"Machine PATH: no WindowsApps entry \\(good\\)\" }')"
     ],
     "additionalDirectories": [
       "C:\\Users\\juwel\\AppData\\Local\\Temp"

@@ -1,12 +1,12 @@
 # List 
-# Lists
-#     What are Lists?
-#     Creating Lists
-#     Accessing Elements
-#     Access by index
-#     Negative indexing
-#     Modifying Lists
-#     Slicing Lists
+## Lists
+##     What are Lists?
+##     Creating Lists
+##     Accessing Elements
+##     Access by index
+##     Negative indexing
+##     Modifying Lists
+##     Slicing Lists
 
 
 number = [1, 2, 3, 4, 5]
@@ -38,6 +38,29 @@ fruits.pop()  # Remove the last element ('grape')
 print(fruits)  # Output: ['apple', 'kiwi', 'orange']
 
 
+sliced_fruits = fruits[1:3]  # Get elements from index 1 to 2
+print(sliced_fruits)  # Output: ['kiwi', 'orange']
 
 
-# git add . && git commit -m "Add list operations examples" && git push origin master && clear
+# Tuples
+
+# Creating a tuple
+colors = ('red', 'green', 'blue')
+print(colors)  # Output: ('red', 'green', 'blue')
+single_element_tuple = ("yellow",)  # Note the comma
+
+# Accessing elements in a tuple
+print(single_element_tuple)  # Output: ('yellow',)
+
+print(colors[0])  # Output: 'red'
+print(colors[-1])  # Output: 'blue'
+
+# Immutable nature of tuples
+# colors[0] = 'purple'  # This will raise a TypeError
+
+
+
+
+
+
+# git add . && git commit -m "Add list and tuple operations examples" && git push origin master && clear
